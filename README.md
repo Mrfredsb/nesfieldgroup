@@ -1,7 +1,7 @@
 # Nesfield Group website
 
 ## Before deploying
-Put your six image files in `client/public/images/` with these exact names
+Put your six image files in `client/public/images/` with these names
 (they were previously served by Manus and are not in the source zip):
 
 - nesfield_group_hero_landscape_621221a9.png
