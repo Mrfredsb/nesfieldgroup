@@ -12,12 +12,12 @@ import {
 } from "lucide-react";
 
 const ASSETS = {
-  hero: "/images/nesfield_group_hero_landscape_621221a9.png",
-  heritage: "/images/nesfield_group_logo_heritage_beeb55ef.png",
-  monogram: "/images/nesfield_group_monogram_only_be32f147.png",
-  garden: "/images/nesfield_group_logo_garden_lion_0b4ee8d3.png",
-  symbol: "/images/nesfield_group_symbol_tagline_patiENCE_a6921968.png",
-  lionOverlay: "/images/nesfield_group_lion_overlay_d625e32d.png",
+  hero: "/images/nesfield_group_hero_landscape.png",
+  heritage: "/images/nesfield_group_logo_heritage.png",
+  monogram: "/images/nesfield_group_monogram_only.png",
+  garden: "/images/nesfield_group_logo_garden_lion.png",
+  symbol: "/images/nesfield_group_symbol_tagline_patiENCE.png",
+  lionOverlay: "/images/nesfield_group_logo_garden_lion.png",
 };
 
 const navItems = [
